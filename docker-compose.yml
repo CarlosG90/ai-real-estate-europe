@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  real-estate-ai:
+    build: .
+    ports:
+      - "8080:8080"
+    # Uncomment the following lines to add environment variables or
+    # dependencies on other services (e.g. a database)
+    # environment:
+    #   - DATABASE_URL=postgresql://user:password@db:5432/realestate
+    # depends_on:
+    #   - db
+
+  # Example of a database service.  This is commented out by default
+  # because the application does not require a database.  If you add
+  # persistence, you can enable and customise this section.
+  # db:
+  #   image: postgres:15
+  #   restart: always
+  #   environment:
+  #     POSTGRES_USER: user
+  #     POSTGRES_PASSWORD: password
+  #     POSTGRES_DB: realestate
+  #   ports:
+  #     - "5432:5432"
